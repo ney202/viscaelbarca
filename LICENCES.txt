@@ -1,0 +1,44 @@
+BARCELONA 3D EXPERIENCE : SOURCES ET LICENCES
+Ce fichier doit rester en ligne avec le site : plusieurs licences demandent de citer les auteurs.
+
+Projet personnel, non affilié au FC Barcelona, à Spotify ni aux constructeurs automobiles.
+Les noms, logos et formes des marques restent la propriété de leurs détenteurs : à vérifier avant tout usage commercial.
+
+PLAN DE LA VILLE (rues, immeubles, stade)
+  © les contributeurs d'OpenStreetMap, licence ODbL - openstreetmap.org/copyright (extrait BBBike)
+PHOTOS AÉRIENNES (sols et toits)
+  Institut Cartogràfic i Geològic de Catalunya (ICGC), orthophoto 2021, CC BY 4.0 - www.icgc.cat
+  Images recadrées et reteintées.
+RELIEF
+  Instituto Geográfico Nacional (Espagne), CC BY 4.0 - www.scne.es
+  Terrain Tiles (AWS Open Data)
+TEXTURES SCANNÉES, CIELS, MOBILIER ET PLANTES
+  Poly Haven, CC0 - polyhaven.com
+PERSONNAGES
+  Packs MakeHuman Community, CC0, assemblés avec l'extension MPFB
+MOTEUR 3D
+  three.js, licence MIT - threejs.org
+POLICES
+  Google Fonts, licence SIL Open Font
+SAGRADA FAMÍLIA, CAMP NOU ET AUTRES MONUMENTS
+  Géométrie originale simplifiée d'après OpenStreetMap ; ce ne sont pas des relevés.
+
+VÉHICULES
+  Projet openx-assets - github.com/bounverif/openx-assets - MPL-2.0 et CC BY 4.0
+  Adaptation openx-assets : Dogan Ulus. Modèles modifiés ici (peinture, assemblage, allègement, plaques fictives).
+  - generic_hatchback_2011 : Daniel Zhabotinsky, sketchfab.com/DanielZhabotinsky, CC BY 4.0
+  - generic_hatchback_2007 : Daniel Zhabotinsky, sketchfab.com/DanielZhabotinsky, CC BY 4.0
+  - generic_compact_2007 : Daniel Zhabotinsky, sketchfab.com/DanielZhabotinsky, CC BY 4.0
+  - generic_sedan_2003 : Daniel Zhabotinsky, sketchfab.com/DanielZhabotinsky, CC BY 4.0
+  - toyota_corolla_2014 : Armored Wave, sketchfab.com/armoredwave, CC BY 4.0
+  - mini_countryman_2017 : razor24, sketchfab.com/razor24, CC BY 4.0
+  - volvo_ex30_2024 : Mehdi Lagzouli, sketchfab.com/LagzDesign, CC BY 4.0
+  - volvo_v60_polestar_2013 : myedsu, sketchfab.com/myedsu, CC BY 4.0
+  - tesla_model3_2017 : wintrez, sketchfab.com/wintrez, CC BY 4.0
+  - dacia_duster_2010 : razor24, sketchfab.com/razor24, CC BY 4.0
+  - hyundai_tucson_2015 : razor24, sketchfab.com/razor24, CC BY 4.0
+  - hyundai_ioniq_5_2022 : andikapratamaw, sketchfab.com/andikapratamaw, CC BY 4.0
+  - audi_q7_2015 : razor24, sketchfab.com/razor24, CC BY 4.0
+  - fiat_ducato_2014 : razor24, sketchfab.com/razor24, CC BY 4.0
+  - iveco_daily_2019 : Max, sketchfab.com/Max-7215, CC BY 4.0
+  - mercedes_sprinter_2006 : Max, sketchfab.com/Max-7215, CC BY 4.0
